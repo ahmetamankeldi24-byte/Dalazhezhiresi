@@ -1,0 +1,546 @@
+<!doctype html>
+<html lang="kk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101b2d">
+  <title>Дала шежіресі — X–XIII ғасырлар</title>
+  <style>
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap');
+:root{--bg:#0d1726;--panel:#142238;--panel2:#1a2b43;--gold:#d7ad67;--cream:#f3ead9;--muted:#a9b5c5;--line:#2b3b50;--green:#8eb6a0}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body.modal-open{overflow:hidden}body{margin:0;background:var(--bg);color:var(--cream);font-family:Manrope,Arial,sans-serif}a{color:inherit;text-decoration:none}.topbar{height:78px;padding:0 7vw;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff12;background:#0d1726eF;position:sticky;top:0;z-index:5;backdrop-filter:blur(14px)}.brand{display:flex;gap:12px;align-items:center;font-weight:800;letter-spacing:2px;font-size:13px}.brand-mark{color:var(--gold);font-size:30px}.brand small{display:block;color:var(--muted);font-size:9px;letter-spacing:3px;margin-top:4px}.topbar nav{display:flex;gap:30px;color:#c4cddb;font-size:12px}.topbar nav a:hover{color:var(--gold)}.menu-btn{display:none;background:none;color:var(--cream);border:0;font-size:24px}
+.hero{min-height:610px;padding:80px 7vw 65px;display:grid;grid-template-columns:1fr 1fr;gap:5vw;align-items:center;background:radial-gradient(ellipse at 20% 20%,#20334b 0,transparent 48%),linear-gradient(120deg,#0d1726,#142238)}.eyebrow{font-size:10px;letter-spacing:3px;font-weight:800;color:var(--gold);margin:0 0 18px}.hero h1{font:800 clamp(48px,6vw,78px)/1.05 'Playfair Display',Georgia,serif;margin:0;letter-spacing:-2px}.hero h1 em{color:var(--gold);font-style:normal}.hero-copy{max-width:540px;color:#b9c3d0;line-height:1.85;font-size:14px;margin:25px 0 28px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap}.button{border:1px solid var(--gold);padding:14px 20px;display:inline-flex;align-items:center;gap:20px;font:700 11px Manrope;letter-spacing:.4px;cursor:pointer;transition:.2s}.button.primary{background:var(--gold);color:#172235}.button.primary:hover{background:#edc987;transform:translateY(-2px)}.button.ghost{color:var(--cream);border-color:#607087}.button.ghost:hover{border-color:var(--gold)}.hero-stats{display:flex;gap:40px;margin-top:48px}.hero-stats strong{display:block;color:var(--gold);font:700 27px 'Playfair Display'}.hero-stats span{font-size:10px;color:var(--muted)}
+.hero-art{height:390px;position:relative;overflow:hidden;border:1px solid #ffffff22;background:linear-gradient(#253d55 0%,#b47d55 70%,#6d5948 100%);box-shadow:0 25px 70px #0006}.sun{position:absolute;width:125px;height:125px;border-radius:50%;background:#e8c17d;right:18%;top:14%;box-shadow:0 0 70px #e8c17d88}.mountain{position:absolute;bottom:0;width:0;height:0;border-left:260px solid transparent;border-right:260px solid transparent}.mountain.back{left:-50px;border-bottom:230px solid #53606a}.mountain.front{right:-70px;border-bottom:170px solid #283d43;border-left-width:320px;border-right-width:320px}.ornament{position:absolute;left:12%;top:18%;font-size:85px;color:#f0d7a5aa;transform:rotate(20deg)}.horse{position:absolute;bottom:62px;left:44%;font-size:92px;color:#171f27;filter:drop-shadow(0 8px 4px #0006)}.art-label{position:absolute;bottom:18px;left:22px;font-size:9px;letter-spacing:3px;color:#f7e8cb}
+.section{padding:88px 7vw}.section-heading{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:32px}.section-heading h2,.callout h2{font:700 clamp(30px,4vw,43px) 'Playfair Display';margin:0}.section-heading>p{max-width:340px;color:var(--muted);font-size:12px;line-height:1.8;margin:0 0 4px}.state-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.state-card{background:var(--panel);border:1px solid var(--line);padding:25px;min-height:180px;position:relative;transition:.2s}.state-card:hover{transform:translateY(-4px);border-color:#a78350}.state-card .number{color:var(--gold);font:700 12px 'Playfair Display'}.state-card h3{font:700 22px 'Playfair Display';margin:18px 0 9px}.state-card p{font-size:11px;color:var(--muted);line-height:1.7;margin:0}.state-card .period{position:absolute;right:20px;top:23px;color:#7e8da0;font-size:9px;letter-spacing:1px}
+.missions-section{background:#101e30}.mission-list{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.mission-card{padding:22px;background:var(--panel);border:1px solid var(--line)}.mission-card .tag{font-size:9px;color:var(--gold);letter-spacing:1.5px}.mission-card h3{font:700 19px 'Playfair Display';margin:12px 0}.mission-card p{font-size:11px;color:var(--muted);line-height:1.7;min-height:40px}.mission-card button{margin-top:12px;background:none;border:0;border-bottom:1px solid var(--gold);color:var(--gold);padding:8px 0;font:700 10px Manrope;cursor:pointer}.mission-card.done{border-color:#658d78}.mission-card.done button{color:var(--green);border-color:var(--green)}
+.timeline{border-left:1px solid #8b7048;margin:20px 0 0 10px;padding-left:28px;display:grid;gap:22px}.timeline-item{position:relative;display:grid;grid-template-columns:100px 1fr;gap:20px}.timeline-item:before{content:'';position:absolute;width:9px;height:9px;border-radius:50%;background:var(--gold);left:-33px;top:5px}.timeline-item time{color:var(--gold);font-weight:800;font-size:12px}.timeline-item p{margin:0;color:#c0cad5;font-size:12px;line-height:1.7}
+.callout{margin:0 7vw 75px;padding:42px 48px;background:linear-gradient(110deg,#273b4e,#182b3e);display:flex;justify-content:space-between;align-items:center;gap:20px;border:1px solid #ffffff18}.callout h2{font-size:32px}footer{border-top:1px solid var(--line);padding:25px 7vw;display:flex;justify-content:space-between;color:#8998aa;font-size:9px;letter-spacing:1px}footer span:first-child{color:var(--gold);font-weight:800}
+.mission-dialog{position:fixed;inset:0;z-index:1000;display:flex;align-items:center;justify-content:center;padding:18px;background:#050b13d9;backdrop-filter:blur(5px)}
+.mission-dialog[hidden]{display:none!important}
+.mission-dialog-panel{position:relative;width:min(520px,100%);max-height:88vh;overflow:auto;background:#142238;color:var(--cream);border:1px solid #a78350;padding:32px;box-shadow:0 20px 90px #000b}.dialog-close{float:right;background:none;border:0;color:var(--cream);font-size:27px;cursor:pointer}.mission-dialog h2{font:700 28px 'Playfair Display';margin:0 0 20px}.question{line-height:1.7;color:#d4dce5;font-size:13px}.answer-list{display:grid;gap:9px;margin:20px 0}.answer-option{padding:13px;border:1px solid var(--line);background:#1a2b43;color:var(--cream);text-align:left;cursor:pointer;font:500 12px Manrope}.answer-option.selected{border-color:var(--gold);background:#3b3428}.feedback{font-size:12px;line-height:1.7;min-height:20px;color:var(--green)}.full{width:100%;justify-content:center}.full:disabled{opacity:.4;cursor:not-allowed}
+@media(max-width:800px){.topbar{padding:0 5vw}.topbar nav{display:none;position:absolute;top:77px;left:0;right:0;padding:20px 5vw;background:#101e30;flex-direction:column;gap:18px}.topbar nav.open{display:flex}.menu-btn{display:block}.hero{padding:60px 6vw;grid-template-columns:1fr;gap:35px}.hero-art{height:290px}.section{padding:65px 6vw}.state-grid,.mission-list{grid-template-columns:1fr 1fr}.section-heading{display:block}.section-heading>p{margin-top:15px}.callout{margin:0 6vw 55px;padding:30px;align-items:flex-start;flex-direction:column}footer{padding:22px 6vw;gap:15px;flex-wrap:wrap}}
+@media(max-width:500px){.hero h1{font-size:49px}.hero-stats{gap:22px}.hero-stats strong{font-size:23px}.hero-stats span{font-size:9px}.state-grid,.mission-list{grid-template-columns:1fr}.state-card{min-height:150px}.timeline-item{grid-template-columns:75px 1fr;gap:12px}.callout h2{font-size:27px}}
+
+/* 1.1: ойын барысын бірден көруге арналған қолжетімді индикатор */
+.progress-panel{max-width:510px;margin-top:25px;padding:16px 18px;background:#ffffff08;border:1px solid #ffffff18}
+.progress-copy{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:9px;letter-spacing:1.5px;color:var(--muted);font-weight:800}
+.progress-copy strong{font:700 17px 'Playfair Display',Georgia,serif;color:var(--gold);letter-spacing:0}
+.progress-track{height:8px;margin-top:11px;background:#314156;border-radius:20px;overflow:hidden}
+.progress-track span{display:block;width:0;height:100%;background:linear-gradient(90deg,#a9824e,var(--gold));border-radius:20px;transition:width .35s ease}
+.progress-panel p{margin:9px 0 0;color:var(--muted);font-size:10px;line-height:1.5}
+:focus-visible{outline:3px solid #f0c879;outline-offset:4px}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+
+/* 1.2: миссиядағы тарихи дереккөзге тікелей сілтеме */
+.mission-source{margin:8px 0 18px;font-size:11px;line-height:1.6}
+.mission-source a{color:var(--gold);text-decoration:underline;text-underline-offset:3px}
+.mission-source a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+
+
+/* 1.3: тарихи аймақтарды бағдарлық картадан таңдау */
+.map-section{background:#0d1726}
+.map-note{max-width:900px;margin:-12px 0 24px;padding:12px 15px;border-left:3px solid var(--gold);background:#ffffff08;color:var(--muted);font-size:11px;line-height:1.7}
+.map-layout{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(280px,.85fr);gap:18px;align-items:stretch}
+.map-visual{position:relative;min-height:390px;overflow:hidden;border:1px solid #ffffff20;background:#102235}
+.history-map{position:absolute;inset:0;width:100%;height:100%}
+.map-pins{position:absolute;inset:0}
+.map-pin{position:absolute;transform:translate(-50%,-50%);width:36px;height:36px;border:2px solid #f5e4c5;border-radius:50%;background:#17283a;color:#f3ead9;font:800 13px Manrope;cursor:pointer;box-shadow:0 4px 18px #0008;transition:transform .18s,background .18s}
+.map-pin:hover,.map-pin.active{background:var(--gold);color:#172235;transform:translate(-50%,-50%) scale(1.14)}
+.map-stamp{position:absolute;left:16px;bottom:14px;color:#e6d4b6;font-size:9px;letter-spacing:2px;text-shadow:0 2px 6px #000}
+.map-side{display:flex;flex-direction:column;gap:12px}
+.map-key{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.map-key-btn{display:flex;align-items:center;gap:10px;min-height:62px;padding:10px;border:1px solid var(--line);background:var(--panel);color:var(--cream);text-align:left;cursor:pointer}
+.map-key-btn:hover,.map-key-btn.active{border-color:var(--gold);background:#1d2c40}
+.map-key-number{display:grid;place-items:center;flex:0 0 27px;height:27px;border-radius:50%;background:#34485b;color:var(--gold);font-size:11px;font-weight:800}
+.map-key-btn.active .map-key-number{background:var(--gold);color:#172235}
+.map-key-btn strong{display:block;font-size:10px;line-height:1.4}
+.map-key-btn small{display:block;margin-top:3px;color:var(--muted);font-size:8px;line-height:1.4}
+.map-detail{flex:1;padding:20px;background:linear-gradient(145deg,#1a2b43,#132237);border:1px solid var(--line)}
+.map-detail .eyebrow{margin-bottom:9px;font-size:9px}
+.map-detail h3{margin:0 0 8px;font:700 22px 'Playfair Display',Georgia,serif}
+.map-detail p{color:#c2ccd7;font-size:11px;line-height:1.75}
+.map-detail .map-area{margin:0;color:var(--gold);font-weight:800}
+.map-detail a{display:inline-block;margin-top:7px;color:var(--gold);font-size:10px;text-decoration:underline;text-underline-offset:3px}
+.map-pin:focus-visible,.map-key-btn:focus-visible{outline:3px solid #f0c879;outline-offset:3px}
+@media(max-width:900px){.map-layout{grid-template-columns:1fr}.map-visual{min-height:350px}.map-key{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:600px){.map-visual{min-height:290px}.map-key{grid-template-columns:1fr 1fr}.map-pin{width:32px;height:32px;font-size:11px}.map-stamp{font-size:7px;letter-spacing:1px}.map-detail{padding:17px}}
+@media(max-width:380px){.map-key{grid-template-columns:1fr}.map-visual{min-height:250px}}
+
+
+/* 1.4: миссияларды орындалу күйі бойынша сүзу */
+.mission-tools{display:flex;flex-wrap:wrap;gap:9px;margin:0 0 12px}
+.mission-filter{display:inline-flex;align-items:center;gap:9px;padding:10px 14px;border:1px solid var(--line);background:var(--panel);color:var(--muted);font:700 10px Manrope,sans-serif;cursor:pointer;transition:background .18s,border-color .18s,color .18s}
+.mission-filter span{display:inline-grid;place-items:center;min-width:21px;height:21px;padding:0 5px;border-radius:20px;background:#ffffff12;color:var(--cream);font-size:9px}
+.mission-filter:hover,.mission-filter.active{border-color:var(--gold);color:var(--cream);background:#26364a}
+.mission-filter.active span{background:var(--gold);color:#172235}
+.mission-filter-status{min-height:18px;margin:0 0 18px;color:var(--muted);font-size:10px;line-height:1.6}
+.mission-empty{grid-column:1/-1;margin:0;padding:24px;border:1px dashed var(--line);color:var(--muted);font-size:12px;line-height:1.7}
+.mission-filter:focus-visible{outline:3px solid #f0c879;outline-offset:3px}
+@media(max-width:500px){.mission-tools{display:grid;grid-template-columns:1fr}.mission-filter{justify-content:space-between;width:100%}}
+
+
+/* 1.5: XP арқылы дәреже және миссия жетістіктері */
+.rank-panel{margin-top:17px;padding:15px 16px;background:#0c1725a8;border:1px solid #d7ad6733}
+.rank-heading{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.rank-kicker{display:block;margin-bottom:5px;color:var(--muted);font-size:8px;font-weight:800;letter-spacing:1.7px}
+.rank-heading strong{display:block;color:var(--cream);font:700 16px 'Playfair Display',Georgia,serif}
+.rank-xp{flex:0 0 auto;color:var(--gold);font-size:10px;font-weight:800}
+.rank-track{height:6px;margin-top:12px;overflow:hidden;border-radius:20px;background:#314156}
+.rank-track span{display:block;width:0;height:100%;border-radius:20px;background:linear-gradient(90deg,#8d7048,var(--gold));transition:width .3s ease}
+.rank-text{margin:7px 0 12px;color:var(--muted);font-size:9px;line-height:1.5}
+.achievement-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+.achievement-chip{display:flex;align-items:center;gap:8px;min-width:0;padding:8px;border:1px solid var(--line);background:#ffffff05}
+.achievement-chip.earned{border-color:#8eb6a077;background:#8eb6a012}
+.achievement-chip.locked{opacity:.58}
+.achievement-icon{display:grid;place-items:center;flex:0 0 25px;width:25px;height:25px;border-radius:50%;background:#ffffff10;color:var(--gold);font-size:12px}
+.achievement-chip.earned .achievement-icon{background:#8eb6a022;color:var(--green)}
+.achievement-copy{display:block;min-width:0}
+.achievement-copy strong{display:block;overflow:hidden;color:var(--cream);font-size:8px;line-height:1.35;text-overflow:ellipsis;white-space:nowrap}
+.achievement-copy small{display:block;margin-top:3px;color:var(--muted);font-size:7px;letter-spacing:.7px;line-height:1.35}
+.rank-track:focus-visible,.achievement-chip:focus-visible{outline:3px solid #f0c879;outline-offset:3px}
+@media(max-width:500px){.rank-panel{padding:13px}.achievement-list{grid-template-columns:1fr 1fr}.achievement-chip{padding:7px;gap:6px}.rank-heading strong{font-size:14px}}
+
+
+/* 1.6: миссияларды қиындық деңгейі бойынша іріктеу */
+.filter-caption{margin:16px 0 8px;color:var(--muted);font-size:8px;font-weight:800;letter-spacing:1.7px}
+.difficulty-caption{margin-top:17px}
+.difficulty-tools{margin-bottom:10px}
+.difficulty-filter.active{border-color:#b9a1d6;background:#302a40}
+.difficulty-filter.active span{background:#b9a1d6;color:#1b2030}
+.mission-card-meta{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:22px}
+.difficulty-badge{display:inline-flex;align-items:center;padding:5px 8px;border:1px solid var(--line);font-size:8px;font-weight:800;letter-spacing:.4px;white-space:nowrap}
+.difficulty-easy{color:#9bc9a8;border-color:#668e6f66;background:#668e6f16}
+.difficulty-medium{color:#e2bd79;border-color:#b58d4f66;background:#b58d4f16}
+.difficulty-hard{color:#d9a2a2;border-color:#b56e6e66;background:#b56e6e16}
+.difficulty-unknown{color:var(--muted)}
+.mission-card-footer{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:12px}
+.mission-card-footer small{color:var(--muted);font-size:9px;font-weight:800;white-space:nowrap}
+.mission-card-footer button{margin-top:0}
+@media(max-width:500px){.mission-card-meta{align-items:flex-start;flex-wrap:wrap}.mission-card-footer{align-items:flex-end}}
+
+/* 1.7: мемлекет карточкаларынан миссияны тікелей бастау */
+.state-play{display:inline-flex;align-items:center;margin-top:16px;padding:10px 0 7px;border:0;border-bottom:1px solid var(--gold);background:transparent;color:var(--gold);font:700 10px Manrope,sans-serif;cursor:pointer}
+.state-play:hover{color:#f2d39b}
+.state-play:focus-visible,.answer-option:focus-visible,.mission-card button:focus-visible{outline:3px solid #f0c879;outline-offset:3px}
+
+/* 1.8: show dialog even in browsers without the native dialog API */
+.mission-dialog[open]{display:block;position:fixed;inset:50% auto auto 50%;transform:translate(-50%,-50%);max-height: min(88vh, 760px);overflow:auto;z-index:1000}
+.mission-dialog[open]::backdrop{background:#050b13c9}
+.state-play{display:inline-flex;margin-top:18px;padding:10px 13px;border:1px solid var(--gold);background:transparent;color:var(--gold);font:700 10px Manrope,sans-serif;cursor:pointer}
+.state-play:hover,.state-play:focus-visible{background:var(--gold);color:#172235}
+
+</style>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home"><span class="brand-mark">✦</span><span>ДАЛА ШЕЖІРЕСІ<small>X–XIII ҒАСЫРЛАР</small></span></a>
+    <nav>
+      <a href="#world">Тарихи әлем</a>
+      <a href="#map">Тарихи карта</a>
+      <a href="#missions">Миссиялар</a>
+      <a href="#knowledge">Білім қазынасы</a>
+    </nav>
+    <button class="menu-btn" id="menuBtn" aria-label="Мәзір">☰</button>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">ИНТЕРАКТИВТІ ТАРИХИ ОЙЫН</p>
+        <h1>Ұлы дала<br><em>тарихына</em> саяхат</h1>
+        <p class="hero-copy">X–XIII ғасырлардағы Қазақстанның мемлекеттері, билеушілері мен ұлы оқиғаларын зертте. Білім жина, миссияларды орында, тарих ізін жалғастыр.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#missions">Саяхатты бастау <span>→</span></a>
+          <a class="button ghost" href="#world">Тарихи әлемді көру</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong id="completedCount">0</strong><span>орындалған миссия</span></div>
+          <div><strong id="xpCount">0</strong><span>жиналған ұпай</span></div>
+          <div><strong>9</strong><span>тарихи мемлекет пен бірлестік</span></div>
+        </div>
+        <div class="progress-panel" aria-label="Ойын барысы">
+          <div class="progress-copy"><span>ТАРИХИ САЯХАТ ПРОГРЕСІ</span><strong id="progressPercent">0%</strong></div>
+          <div class="progress-track" id="progressTrack" role="progressbar" aria-label="Орындалған миссиялар" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span id="progressFill"></span></div>
+          <p id="progressText">0 / 10 миссия орындалды. Алғашқы миссияны баста!</p>
+          <div class="rank-panel" aria-live="polite" aria-atomic="true">
+            <div class="rank-heading">
+              <div><span class="rank-kicker">СЕНІҢ ДӘРЕЖЕҢ</span><strong id="rankTitle">1-деңгей · Жас зерттеуші</strong></div>
+              <span class="rank-xp" id="rankXp">0 XP</span>
+            </div>
+            <div class="rank-track" id="rankTrack" role="progressbar" aria-label="Келесі дәрежеге жету барысы" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span id="rankFill"></span></div>
+            <p id="rankText" class="rank-text">Келесі дәреже: 200 XP. Тағы 200 XP жина!</p>
+            <div id="achievementList" class="achievement-list" aria-label="Жетістіктер"></div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="Ұлы дала көрінісі">
+        <div class="sun"></div><div class="mountain back"></div><div class="mountain front"></div>
+        <div class="ornament">ᛉ</div><div class="horse">♞</div>
+        <div class="art-label">ҰЛЫ ДАЛА · 1000 ЖЫЛ БҰРЫН</div>
+      </div>
+    </section>
+
+    <section class="section" id="world">
+      <div class="section-heading"><div><p class="eyebrow">ТАРИХИ ӘЛЕМ</p><h2>Даладағы мемлекеттер</h2></div><p>X–XIII ғасырларда Ұлы далада түрлі мемлекеттер мен бірлестіктер өмір сүрді.</p></div>
+      <div class="state-grid" id="stateGrid"></div>
+    </section>
+
+    <section class="section map-section" id="map">
+      <div class="section-heading"><div><p class="eyebrow">ТАРИХИ ГЕОГРАФИЯ</p><h2>Дала кеңістігінің картасы</h2></div><p>Мемлекеттер мен бірлестіктердің негізгі орналасу аймақтарын салыстыр.</p></div>
+      <p class="map-note">Бұл — бағдарлық сызба: нүктелер мен аймақтар нақты мемлекеттік шекараны білдірмейді. Саяси ықпал мен қоныстану аумағы ғасырлар бойы өзгеріп отырған.</p>
+      <div class="map-layout">
+        <div class="map-visual" aria-label="Ортағасырлық Қазақстан мен оған көршілес өңірлердің бағдарлық сызбасы">
+          <svg class="history-map" viewBox="0 0 900 500" role="img" aria-labelledby="mapSvgTitle mapSvgDesc">
+            <title id="mapSvgTitle">X–XIII ғасырлардағы тарихи кеңістік</title>
+            <desc id="mapSvgDesc">Картада Арал маңы, Сырдария, Жетісу, Ертіс және Алтайға жалғасқан өңірлер шартты түрде белгіленген.</desc>
+            <defs>
+              <pattern id="mapDots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#d7ad67" opacity=".18"/></pattern>
+              <linearGradient id="landShade" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#42586a"/><stop offset="1" stop-color="#243d4a"/></linearGradient>
+            </defs>
+            <rect width="900" height="500" fill="#102235"/>
+            <rect width="900" height="500" fill="url(#mapDots)"/>
+            <path d="M70 160 L145 115 L245 126 L325 93 L430 105 L525 85 L625 117 L700 137 L805 180 L790 224 L824 278 L765 319 L700 372 L610 382 L535 415 L430 394 L350 418 L260 390 L180 365 L120 316 L78 250 Z" fill="url(#landShade)" stroke="#9b8b70" stroke-width="2" stroke-dasharray="7 7" opacity=".88"/>
+            <path d="M115 210 C220 170 300 190 390 170 S570 150 760 190" fill="none" stroke="#d7ad67" stroke-width="1.4" opacity=".25"/>
+            <path d="M175 322 C270 300 350 330 450 315 S590 320 690 290" fill="none" stroke="#80b9c4" stroke-width="4" stroke-linecap="round" opacity=".78"/>
+            <path d="M680 90 C665 150 710 190 690 250 S715 310 700 360" fill="none" stroke="#80b9c4" stroke-width="4" stroke-linecap="round" opacity=".72"/>
+            <ellipse cx="220" cy="300" rx="55" ry="24" fill="#80b9c4" opacity=".23" stroke="#9acbd2" stroke-width="1.5"/>
+            <ellipse cx="585" cy="278" rx="48" ry="18" fill="#80b9c4" opacity=".14" stroke="#9acbd2" stroke-width="1.2"/>
+            <g fill="#d9d0bd" font-family="Manrope,Arial,sans-serif" font-size="14" letter-spacing="2" opacity=".72">
+              <text x="178" y="275">АРАЛ МАҢЫ</text>
+              <text x="350" y="350">СЫРДАРИЯ</text>
+              <text x="540" y="250">ЖЕТІСУ</text>
+              <text x="705" y="245">ЕРТІС</text>
+              <text x="760" y="115">АЛТАЙ</text>
+              <text x="405" y="155">ДАЛА АЙМАҒЫ</text>
+            </g>
+            <g transform="translate(835 45)" fill="none" stroke="#d7ad67" stroke-width="2"><path d="M0 28 L0 0 M-7 10 L0 0 L7 10"/><text x="0" y="45" text-anchor="middle" fill="#d7ad67" stroke="none" font-size="11">С</text></g>
+          </svg>
+          <div id="mapPins" class="map-pins" aria-label="Картадағы аймақтар"></div>
+          <div class="map-stamp">X–XIII ҒАСЫРЛАР · БАҒДАРЛЫҚ СЫЗБА</div>
+        </div>
+        <div class="map-side">
+          <div class="map-key" id="mapKey" aria-label="Карта аймақтарын таңдау"></div>
+          <article class="map-detail" id="mapDetail" aria-live="polite" aria-atomic="true">
+            <p class="eyebrow">ТАҢДАЛҒАН АЙМАҚ</p>
+            <h3 id="mapDetailTitle">Оғыз мемлекеті</h3>
+            <p class="map-area" id="mapDetailArea"></p>
+            <p id="mapDetailText"></p>
+            <a id="mapDetailSource" href="#" target="_blank" rel="noopener noreferrer">Тарихи дереккөзді оқу ↗</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section missions-section" id="missions">
+      <div class="section-heading"><div><p class="eyebrow">ӨЗІҢДІ СЫНА</p><h2>Тарихи миссиялар</h2></div><p>Әр миссияны орындап, біліміңді және ұпайыңды арттыр.</p></div>
+      <p class="filter-caption">ОРЫНДАЛУ КҮЙІ</p>
+      <div class="mission-tools" id="missionFilters" role="group" aria-label="Миссияларды орындалу күйі бойынша сүзу">
+        <button class="mission-filter active" type="button" data-filter="all" aria-pressed="true">Барлығы <span id="missionAllCount">10</span></button>
+        <button class="mission-filter" type="button" data-filter="todo" aria-pressed="false">Орындалмаған <span id="missionTodoCount">10</span></button>
+        <button class="mission-filter" type="button" data-filter="done" aria-pressed="false">Орындалған <span id="missionDoneCount">0</span></button>
+      </div>
+      <p class="filter-caption difficulty-caption">ҚИЫНДЫҚ ДЕҢГЕЙІ</p>
+      <div class="mission-tools difficulty-tools" id="difficultyFilters" role="group" aria-label="Миссияларды қиындық деңгейі бойынша сүзу">
+        <button class="mission-filter difficulty-filter active" type="button" data-difficulty-filter="all" aria-pressed="true">Барлық деңгей <span id="difficultyAllCount">10</span></button>
+        <button class="mission-filter difficulty-filter" type="button" data-difficulty-filter="easy" aria-pressed="false">Жеңіл <span id="difficultyEasyCount">3</span></button>
+        <button class="mission-filter difficulty-filter" type="button" data-difficulty-filter="medium" aria-pressed="false">Орташа <span id="difficultyMediumCount">5</span></button>
+        <button class="mission-filter difficulty-filter" type="button" data-difficulty-filter="hard" aria-pressed="false">Қиын <span id="difficultyHardCount">2</span></button>
+      </div>
+      <p class="mission-filter-status" id="missionFilterStatus" aria-live="polite">Барлық миссия көрсетілген.</p>
+      <div class="mission-list" id="missionList"></div>
+    </section>
+
+    <section class="section knowledge" id="knowledge">
+      <div class="section-heading"><div><p class="eyebrow">БІЛІМ ҚАЗЫНАСЫ</p><h2>Тарихтан қысқаша</h2></div><p>Маңызды даталар мен ұғымдарды есте сақта.</p></div>
+      <div class="timeline" id="timeline"></div>
+    </section>
+
+    <section class="callout">
+      <div><p class="eyebrow">ТАРИХТЫ БІРГЕ ЗЕРТТЕЙІК</p><h2>Ұлы дала тарихы —<br>ұрпаққа аманат.</h2></div>
+      <a class="button primary" href="#missions">Миссияға өту →</a>
+    </section>
+  </main>
+
+  <footer><span>✦ ДАЛА ШЕЖІРЕСІ</span><span>Оқу мақсатындағы тарихи ойын · 1.9 нұсқа</span></footer>
+
+  <div id="missionDialog" class="mission-dialog" role="dialog" aria-modal="true" aria-labelledby="dialogTitle" hidden>
+    <div class="mission-dialog-panel">
+    <button class="dialog-close" id="dialogClose" aria-label="Жабу">×</button>
+    <p class="eyebrow" id="dialogEyebrow">ТАРИХИ МИССИЯ</p>
+    <h2 id="dialogTitle"></h2>
+    <p id="dialogQuestion" class="question"></p>
+    <div id="answerList" class="answer-list"></div>
+    <p id="feedback" class="feedback" aria-live="polite"></p>
+    <p id="missionSource" class="mission-source" hidden><a id="missionSourceLink" target="_blank" rel="noopener noreferrer"></a></p>
+    <button id="checkAnswer" class="button primary full">Жауапты тексеру</button>
+    </div>
+  </div>
+  <script>
+// Ойын мазмұны осы файлда сақталады. Жаңа мемлекет, миссия немесе дата қосу үшін осы массивтерді толықтырыңыз.
+window.GAME_CONTENT = {
+  states: [
+    {name:"Қарахан мемлекеті",period:"942–1212",missionId:0,desc:"Жетісу мен Мәуереннахр аумағында билік құрған түркі мемлекеті. Ислам мәдениетінің дамуына ықпал етті."},
+    {name:"Оғыз мемлекеті",period:"IX–XI ғғ.",missionId:1,desc:"Сырдарияның төменгі ағысы мен Арал маңында қалыптасқан мемлекет. Астанасы — Янгикент."},
+    {name:"Қимақ қағанаты",period:"IX–XI ғғ.",missionId:4,desc:"Ертіс бойы мен Солтүстік-Шығыс Қазақстан аумағында өмір сүрген тайпалық бірлестік."},
+    {name:"Қыпшақ хандығы",period:"XI–XIII ғғ.",missionId:2,desc:"Дешті Қыпшақ даласында ықпалды күшке айналған бірлестік. Батыс пен Шығыс арасындағы байланыстарға әсер етті."},
+    {name:"Қарақытай мемлекеті",period:"XII–XIII ғғ.",missionId:5,desc:"Жетісу мен оған көршілес өңірлерде билік жүргізген мемлекет. Астанасы Баласағұн маңында болды."},
+    {name:"Найман ұлысы",period:"XII–XIII ғғ. басы",desc:"Наймандардың саяси бірлестігі Жоғарғы Ертіс пен Орхон аралығындағы кеңістікте қалыптасты. Билеушілерінің қатарында Инанч-білге, Бұйрық, Даян хан аталады.",missionId:7},
+    {name:"Керейіт ұлысы",period:"XII–XIII ғғ. басы",desc:"Керейіттер Моңғолия мен Алтай өңірінде ықпалды ұлыс құрды. XII ғасырдың соңындағы белгілі билеушісі — Тоғырыл хан (Ван хан).",missionId:8},
+    {name:"Жалайыр ұлысы",period:"XII–XIII ғғ. басы",desc:"Жалайырлар Хилок пен Орхон өзендерінің жоғарғы алабына жақын өңірлерде мекендеген. Олардың бір бөлігі кейін Шыңғыс хан мемлекетінің құрамына енді.",missionId:9}
+  ],
+  missions: [
+    {title:"Қарахан мұрасы",difficulty:"medium",topic:"ҚАРАХАН МЕМЛЕКЕТІ",desc:"Қарахан дәуіріндегі маңызды оқиғаларды анықта.",question:"Қарахан мемлекетінде ислам қай жылы мемлекеттік дін болып жарияланды?",answers:["840 жылы","942 жылы","960 жылы","1212 жылы"],correct:2,explain:"960 жылы ислам Қарахан мемлекетінің мемлекеттік діні болып жарияланды.",xp:100},
+    {title:"Оғыз ордасы",difficulty:"easy",topic:"ОҒЫЗ МЕМЛЕКЕТІ",desc:"Оғыз мемлекетінің саяси орталығын тап.",question:"Оғыз мемлекетінің астанасы қай қала болды?",answers:["Тараз","Янгикент","Сығанақ","Баласағұн"],correct:1,explain:"Янгикент — Сырдарияның төменгі ағысындағы Оғыз мемлекетінің астанасы.",xp:100},
+    {title:"Дешті Қыпшақ",difficulty:"easy",topic:"ҚЫПШАҚ ХАНДЫҒЫ",desc:"Қыпшақтардың тарихи мекенін анықта.",question:"Қыпшақтар мекендеген ұлан-ғайыр даланың атауы қандай?",answers:["Жетісу","Дешті Қыпшақ","Мауараннахр","Ферғана"],correct:1,explain:"Қыпшақтар мекендеген кең дала Дешті Қыпшақ деп аталды.",xp:100},
+    {title:"Моңғол жорығы",difficulty:"hard",topic:"XIII ҒАСЫР",desc:"Қазақстан тарихындағы бетбұрыс кезеңді зертте.",question:"Шыңғыс хан әскерлері Отырарға қай жылы шабуыл жасады?",answers:["1206 жылы","1218 жылы","1219 жылы","1227 жылы"],correct:2,explain:"1219 жылы моңғол әскері Отырарға шабуыл жасап, Орта Азияға жорығын бастады.",xp:150},
+    {title:"Қимақ қағанаты",difficulty:"medium",topic:"ҚИМАҚТАР",desc:"Қимақтардың негізгі аймағын еске түсір.",question:"Қимақ қағанатының негізгі орталықтарының бірі қай өзен бойында орналасты?",answers:["Ертіс","Еділ","Іле","Сырдария"],correct:0,explain:"Қимақтардың негізгі мекендерінің бірі Ертіс өзені бойында болды.",xp:100},
+    {title:"Қарақытайлар",difficulty:"medium",topic:"ЖЕТІСУ ТАРИХЫ",desc:"Қарақытайлар тарихына қатысты сұрақ.",question:"Қарақытай мемлекетінің билеушісі қандай атақ иеленді?",answers:["Қаған","Гүрхан","Сұлтан","Хан"],correct:1,explain:"Қарақытай билеушілері гүрхан атағын қолданды.",xp:100},
+    {title:"Құрылтай шешімі",difficulty:"hard",topic:"МОҢҒОЛ ҰЛЫСЫ",desc:"XIII ғасыр басындағы даладағы саяси өзгерістерді зертте.",question:"1206 жылы Онон өзені бойындағы құрылтайда Темүжінге қандай атақ берілді?",answers:["Гүрхан","Шыңғыс хан","Сұлтан","Елтебер"],correct:1,explain:"1206 жылғы құрылтайда Темүжін бүкіл моңғолдардың билеушісі болып танылып, Шыңғыс хан атағын алды. Бұл оқиға біріккен моңғол мемлекетінің қалыптасуымен байланысты.",xp:120,sourceTitle:"UNESCO — Bira Shagdar, The Mongol Empire in the Thirteenth and Fourteenth Centuries",sourceUrl:"https://en.unesco.org/silkroad/sites/default/files/knowledge-bank-article/the%20mongol%20empire%20in%20the%20thirteenth%20and%20fourteenth%20centuries.pdf"},
+    {title:"Найман ұлысы",difficulty:"medium",topic:"НАЙМАНДАР",desc:"Найман бірлестігінің тарихи кеңістігі мен билеушілерін анықта.",question:"Наймандардың негізгі тарихи қоныстану аймағы қай өңірлердің аралығы ретінде сипатталады?",answers:["Сырдария мен Арал маңы","Жоғарғы Ертіс пен Орхон аралығы","Еділ мен Дон аралығы","Шу мен Талас аңғары"],correct:1,explain:"E-history.kz материалында найман одағы Жоғарғы Ертіс пен Орхон аралығындағы кеңістікпен байланыстырылады. Бұл — бағдарлық сипаттама, өзгермейтін шекара емес.",xp:100,sourceTitle:"E-history.kz — Наймандар, керейіттер, жалайырлар",sourceUrl:"https://e-history.kz/kz/history-of-kazakhstan/show/8760"},
+    {title:"Керейіттер және Тоғырыл хан",difficulty:"medium",topic:"КЕРЕЙІТТЕР",desc:"Керейіттердің белгілі билеушісі мен тарихи кезеңін таны.",question:"XII ғасырдың соңы — XIII ғасырдың басында керейіттердің белгілі билеушісі кім болды?",answers:["Тоғырыл хан (Ван хан)","Күшлік хан","Қайыр хан","Сатұқ Боғра хан"],correct:0,explain:"Тоғырыл хан (Ван хан) — керейіттердің белгілі билеушісі. 1203 жылғы оқиғалардан кейін керейіт бірлестігінің саяси дербестігі моңғолдар тарапынан жойылды.",xp:100,sourceTitle:"E-history.kz — Наймандар, керейіттер, жалайырлар",sourceUrl:"https://e-history.kz/kz/history-of-kazakhstan/show/8760"},
+    {title:"Жалайырлардың мекені",difficulty:"easy",topic:"ЖАЛАЙЫРЛАР",desc:"Жалайырлар туралы деректегі географиялық бағдарды тап.",question:"E-history.kz материалында жалайырлар қай өзендер маңындағы өңірлермен байланыстырылады?",answers:["Іле мен Шу","Хилок пен Орхон","Ертіс пен Есіл","Сырдария мен Әмудария"],correct:1,explain:"Деректе жалайырлар қазіргі Моңғолия аумағындағы Хилок пен Орхон сағасы маңын мекендегені айтылады.",xp:100,sourceTitle:"E-history.kz — Наймандар, керейіттер, жалайырлар",sourceUrl:"https://e-history.kz/kz/history-of-kazakhstan/show/8760"}
+  ],
+  mapRegions: [
+    {id:"oguz",number:"1",name:"Оғыз мемлекеті",area:"Арал маңы · Сырдария аңғары",desc:"Оғыз мемлекетінің астанасы Янгикент (Жанкент) Сырдария бойындағы маңызды саяси және сауда орталығы болды. Картадағы белгі осы өзен аңғары мен Арал маңын бағдарлайды.",sourceTitle:"UNESCO — Silk Roads: Fergana-Syrdarya Corridor",sourceUrl:"https://whc.unesco.org/en/tentativelists/6568",x:24,y:67},
+    {id:"kimak",number:"2",name:"Қимақ қағанаты",area:"Ертіс бойы · Солтүстік-Шығыс өңір",desc:"Қимақтардың негізгі тарихи кеңістігі Алтайдың солтүстігі мен Ертіс маңымен байланысты. Е-history хронологиясы қимақтардың Ертіс өңіріне келуін және қаған ордасының осы аймақта болғанын көрсетеді.",sourceTitle:"E-history.kz — Қимақ қағанатының хронологиясы",sourceUrl:"https://e-history.kz/kz/chronology/event/279",x:72,y:34},
+    {id:"karakhan",number:"3",name:"Қарахан мемлекеті",area:"Жетісу · Шу–Талас · Сырдария",desc:"Қарахан билігі Жетісу, Шу, Талас және Сырдария өңірлерін қамтыды; кейін Мәуереннахрда да орнықты. Мемлекет шығыс және батыс бөліктерге бөлінген кезеңдер болды.",sourceTitle:"E-history.kz — Орта ғасырдағы Қазақстан",sourceUrl:"https://e-history.kz/kz/history-of-kazakhstan/show/8762",x:62,y:72},
+    {id:"kipchak",number:"4",name:"Қыпшақ бірлестігі",area:"Дешті Қыпшақ · кең дала белдеуі",desc:"Дешті Қыпшақ Ертістен батысқа қарай ұлан-ғайыр дала кеңістігін қамтыды. Сондықтан картада қыпшақ аймағы бір нүктемен емес, орталық және солтүстік далаға созылған кең белдеу ретінде шартты белгіленді.",sourceTitle:"E-history.kz — Қыпшақ хандығы",sourceUrl:"https://e-history.kz/kz/history-of-kazakhstan/show/8781",x:43,y:42},
+    {id:"qara-khitai",number:"5",name:"Қарақытай мемлекеті",area:"Еміл · Жетісу · Мәуереннахрға дейін",desc:"Қарақытай билігінің батысқа жылжу жолы Еміл өңірінен басталып, Жетісу мен Баласағұнға, кейін Мәуереннахрға ұласты. Бұл — ықпал аймағының жалпы бағыты, тұрақты шекара емес.",sourceTitle:"E-history.kz — Қидандар қайда кетті?",sourceUrl:"https://e-history.kz/kz/news/show/976",x:68,y:60},
+    {id:"naiman-kereit",number:"6",name:"Найман, керейіт және жалайыр ұлыстары",area:"Жоғарғы Ертіс · Алтай · Орхон өңірі",desc:"Наймандар Жоғарғы Ертіс пен Орхон аралығындағы кеңістікпен, ал керейіттер Моңғолия мен Алтай өңірімен байланыстырылады. Орналасуы мен саяси ықпалы уақыт өте өзгерген; картадағы ортақ белгі тек бағдар береді.",sourceTitle:"E-history.kz — Наймандар, керейіттер, жалайырлар",sourceUrl:"https://e-history.kz/kz/history-of-kazakhstan/show/8760",x:87,y:27},
+    {id:"naiman",number:"7",name:"Найман ұлысы",area:"Жоғарғы Ертіс · Орхон аралығы",desc:"Найман одағы Жоғарғы Ертіс пен Орхон аралығындағы кеңістікпен байланыстырылады. Бұл шартты бағдар ғана: саяси ықпал аумағы кезеңге қарай өзгеріп отырған.",sourceTitle:"E-history.kz — Наймандар, керейіттер, жалайырлар",sourceUrl:"https://e-history.kz/kz/history-of-kazakhstan/show/8760",x:79,y:22},
+    {id:"kereit",number:"8",name:"Керейіт ұлысы",area:"Моңғолия · Алтай · Орхон өңірі",desc:"Керейіттер Шыңғыс ханға дейінгі кезеңде Моңғолия мен Алтай өңірінде ықпалды болған. Картадағы белгі тарихи кеңістікті шамамен көрсетеді.",sourceTitle:"E-history.kz — Наймандар, керейіттер, жалайырлар",sourceUrl:"https://e-history.kz/kz/history-of-kazakhstan/show/8760",x:88,y:38},
+    {id:"jalayir",number:"9",name:"Жалайыр ұлысы",area:"Хилок · Орхон алабы",desc:"Жалайырлар туралы деректер оларды қазіргі Моңғолия аумағындағы Хилок пен Орхон өзендері маңымен байланыстырады.",sourceTitle:"E-history.kz — Наймандар, керейіттер, жалайырлар",sourceUrl:"https://e-history.kz/kz/history-of-kazakhstan/show/8760",x:73,y:16}
+  ],
+  timeline: [
+    {date:"942 ж.",text:"Қарахан мемлекетінің құрылуымен байланысты тарихи кезең басталды."},
+    {date:"960 ж.",text:"Қарахан мемлекетінде ислам мемлекеттік дін болып жарияланды."},
+    {date:"XI ғ.",text:"Қыпшақтардың Дешті Қыпшақ даласындағы саяси ықпалы күшейді."},
+    {date:"XII ғ.",text:"Қарақытайлар Жетісу мен Орта Азияның бірқатар өңірінде үстемдік орнатты."},
+    {date:"1206 ж.",text:"Онон өзені бойындағы құрылтайда Темүжін Шыңғыс хан атағын алып, моңғолдарды бір билікке біріктірді."},
+    {date:"1219 ж.",text:"Моңғол әскерлері Отырарға шабуыл жасады."}
+  ]
+};
+
+</script>
+  <script>
+const data = window.GAME_CONTENT;
+const $ = (s) => document.querySelector(s);
+function loadProgress(){
+  try {
+    const value = JSON.parse(localStorage.getItem('dala-history-progress') || '{"done":[],"xp":0}');
+    return {done:Array.isArray(value.done) ? value.done.filter(i=>Number.isInteger(i)&&i>=0&&i<data.missions.length) : [], xp:Number.isFinite(value.xp)&&value.xp>=0 ? value.xp : 0};
+  } catch { return {done:[],xp:0}; }
+}
+const saved = loadProgress();
+let activeMission = null, selectedAnswer = null, answerChecked = false, missionFilter = 'all', missionDifficulty = 'all';
+
+// Дәреже ұпайы мен жетістіктер бұрыннан сақталған XP және орындалған миссиялардан есептеледі.
+// Сондықтан 1.1–1.4 нұсқаларындағы localStorage деректерін көшіру/өзгерту қажет емес.
+const rankLevels = [
+  {xp:0, name:'Жас зерттеуші'},
+  {xp:200, name:'Дала ізденушісі'},
+  {xp:400, name:'Тарих білгірі'},
+  {xp:600, name:'Шежіреші'},
+  {xp:750, name:'Ұлы дала шежірешісі'}
+];
+const achievementMilestones = [
+  {count:1, title:'Алғашқы қадам', detail:'1 миссияны аяқта', icon:'✦'},
+  {count:3, title:'Ізденімпаз', detail:'3 миссияны аяқта', icon:'◆'},
+  {count:5, title:'Білім жинаушы', detail:'5 миссияны аяқта', icon:'✧'},
+  {count:data.missions.length, title:'Дала шежірешісі', detail:'Барлық миссияны аяқта', icon:'★'}
+];
+
+function save(){ try { localStorage.setItem('dala-history-progress', JSON.stringify(saved)); } catch(e) { console.warn('Прогресс бұл браузерде сақталмады:', e); } renderProgress(); }
+function renderRewards(){
+  const currentIndex = rankLevels.reduce((found, rank, index) => saved.xp >= rank.xp ? index : found, 0);
+  const current = rankLevels[currentIndex];
+  const next = rankLevels[currentIndex + 1];
+  const progress = next ? Math.max(0, Math.min(100, Math.round((saved.xp-current.xp)/(next.xp-current.xp)*100))) : 100;
+  $('#rankTitle').textContent = `${currentIndex + 1}-деңгей · ${current.name}`;
+  $('#rankXp').textContent = `${saved.xp} XP`;
+  $('#rankFill').style.width = `${progress}%`;
+  $('#rankTrack').setAttribute('aria-valuenow', String(progress));
+  $('#rankText').textContent = next
+    ? `Келесі дәреже: ${next.xp} XP. Тағы ${Math.max(0,next.xp-saved.xp)} XP жина!`
+    : 'Ең жоғары дәреже ашылды. Жарайсың!';
+
+  const earnedCount = saved.done.length;
+  $('#achievementList').innerHTML = achievementMilestones.map((badge,index)=>{
+    const earned = earnedCount >= badge.count;
+    const requirement = index === achievementMilestones.length - 1
+      ? `${data.missions.length} миссияны аяқта`
+      : badge.detail;
+    return `<div class="achievement-chip ${earned?'earned':'locked'}" ${earned?'':'aria-label="Әлі ашылмаған жетістік: '+badge.title+'"'}>
+      <span class="achievement-icon" aria-hidden="true">${badge.icon}</span>
+      <span class="achievement-copy"><strong>${badge.title}</strong><small>${earned?'АШЫЛДЫ':requirement}</small></span>
+    </div>`;
+  }).join('');
+}
+function renderProgress(){
+  $('#completedCount').textContent = saved.done.length;
+  $('#xpCount').textContent = saved.xp;
+  const total = data.missions.length;
+  const percent = total ? Math.round(saved.done.length / total * 100) : 0;
+  $('#progressPercent').textContent = percent + '%';
+  $('#progressFill').style.width = percent + '%';
+  $('#progressTrack').setAttribute('aria-valuenow', String(percent));
+  $('#progressText').textContent = `${saved.done.length} / ${total} миссия орындалды. ${percent===100?'Тамаша! Барлық миссия аяқталды!':'Келесі миссияны орындап, саяхатты жалғастыр!'}`;
+  renderRewards();
+}
+function renderStates(){
+  $('#stateGrid').innerHTML = data.states.map((s,i)=>`
+    <article class="state-card"><span class="number">0${i+1}</span><span class="period">${s.period}</span>
+    <h3>${s.name}</h3><p>${s.desc}</p>${Number.isInteger(s.missionId)?`<button class="state-play" type="button" data-state-mission="${s.missionId}">Осы тақырыпты ойнау →</button>`:''}</article>`).join('');
+  $('#stateGrid').addEventListener('click',event=>{
+    const button=event.target.closest('[data-state-mission]');
+    if(button)openMission(Number(button.dataset.stateMission));
+  });
+}
+const difficultyLabels = {easy:'Жеңіл',medium:'Орташа',hard:'Қиын'};
+function renderMissions(){
+  const total = data.missions.length;
+  const doneCount = saved.done.length;
+  const todoCount = Math.max(0, total - doneCount);
+  $('#missionAllCount').textContent = total;
+  $('#missionTodoCount').textContent = todoCount;
+  $('#missionDoneCount').textContent = doneCount;
+  document.querySelectorAll('[data-filter]').forEach(button=>{
+    const active = button.dataset.filter === missionFilter;
+    button.classList.toggle('active', active);
+    button.setAttribute('aria-pressed', String(active));
+  });
+
+  const difficultyCounts = {all:total,easy:0,medium:0,hard:0};
+  data.missions.forEach(mission=>{
+    if (Object.prototype.hasOwnProperty.call(difficultyCounts, mission.difficulty)) difficultyCounts[mission.difficulty]++;
+  });
+  $('#difficultyAllCount').textContent = difficultyCounts.all;
+  $('#difficultyEasyCount').textContent = difficultyCounts.easy;
+  $('#difficultyMediumCount').textContent = difficultyCounts.medium;
+  $('#difficultyHardCount').textContent = difficultyCounts.hard;
+  document.querySelectorAll('[data-difficulty-filter]').forEach(button=>{
+    const active = button.dataset.difficultyFilter === missionDifficulty;
+    button.classList.toggle('active', active);
+    button.setAttribute('aria-pressed', String(active));
+  });
+
+  const visible = data.missions.map((mission,index)=>({mission,index,done:saved.done.includes(index)}))
+    .filter(item => missionFilter === 'all' || (missionFilter === 'done' ? item.done : !item.done))
+    .filter(item => missionDifficulty === 'all' || item.mission.difficulty === missionDifficulty);
+  const statusText = missionFilter === 'all' ? 'Барлық күй' : missionFilter === 'done' ? 'Орындалған' : 'Орындалмаған';
+  const levelText = missionDifficulty === 'all' ? 'барлық деңгей' : `${difficultyLabels[missionDifficulty].toLowerCase()} деңгей`;
+  $('#missionFilterStatus').textContent = `${statusText} · ${levelText}: ${visible.length} миссия. Барлығы: ${total} · Орындалғаны: ${doneCount} · Қалғаны: ${todoCount}.`;
+
+  $('#missionList').innerHTML = visible.length ? visible.map(({mission:m,index:i,done})=>{
+    const level = difficultyLabels[m.difficulty] || 'Деңгейі көрсетілмеген';
+    return `<article class="mission-card ${done?'done':''}"><div class="mission-card-meta"><span class="tag">${m.topic}</span><span class="difficulty-badge difficulty-${m.difficulty||'unknown'}">${level}</span></div>
+      <h3>${m.title}</h3><p>${m.desc}</p><div class="mission-card-footer"><small>${m.xp} XP</small><button type="button" data-mission="${i}">${done?'✓ ҚАЙТА ӨТУ':'МИССИЯНЫ БАСТАУ →'}</button></div></article>`;
+  }).join('') : '<p class="mission-empty">Бұл сүзгіге сәйкес миссия жоқ. Басқа күйді немесе қиындық деңгейін таңда.</p>';
+}
+$('#missionList').addEventListener('click', event => {
+  const button = event.target.closest('[data-mission]');
+  if (button) openMission(Number(button.dataset.mission));
+});
+function selectMapRegion(id){
+  const region=data.mapRegions.find(item=>item.id===id);
+  if(!region)return;
+  $('#mapDetailTitle').textContent=region.name;
+  $('#mapDetailArea').textContent=region.area;
+  $('#mapDetailText').textContent=region.desc;
+  const source=$('#mapDetailSource');
+  source.href=region.sourceUrl;
+  source.textContent='Дереккөз: '+region.sourceTitle+' ↗';
+  document.querySelectorAll('[data-map-region]').forEach(button=>{
+    const active=button.dataset.mapRegion===id;
+    button.classList.toggle('active',active);
+    button.setAttribute('aria-pressed',String(active));
+  });
+}
+function renderMap(){
+  $('#mapPins').innerHTML=data.mapRegions.map(region=>`
+    <button class="map-pin" type="button" data-map-region="${region.id}" style="left:${region.x}%;top:${region.y}%" aria-label="${region.number}. ${region.name}" aria-pressed="false">${region.number}</button>
+  `).join('');
+  $('#mapKey').innerHTML=data.mapRegions.map(region=>`
+    <button class="map-key-btn" type="button" data-map-region="${region.id}" aria-pressed="false">
+      <span class="map-key-number">${region.number}</span><span><strong>${region.name}</strong><small>${region.area}</small></span>
+    </button>
+  `).join('');
+  $('#map').addEventListener('click',event=>{
+    const button=event.target.closest('[data-map-region]');
+    if(button)selectMapRegion(button.dataset.mapRegion);
+  });
+  $('#map').addEventListener('keydown',event=>{
+    if(event.key!=='Enter'&&event.key!==' ')return;
+    const button=event.target.closest('[data-map-region]');
+    if(button){event.preventDefault();selectMapRegion(button.dataset.mapRegion);}
+  });
+  selectMapRegion(data.mapRegions[0]?.id);
+}
+function renderTimeline(){
+  $('#timeline').innerHTML = data.timeline.map(t=>`<div class="timeline-item"><time>${t.date}</time><p>${t.text}</p></div>`).join('');
+}
+function openMission(i){
+  activeMission=i; selectedAnswer=null; answerChecked=false;
+  const m=data.missions[i];
+  if (!m) { activeMission=null; $('#feedback').textContent='Бұл миссия табылмады. Басқа тапсырманы таңда.'; return; }
+  $('#dialogEyebrow').textContent=`${m.topic} · ${difficultyLabels[m.difficulty] || 'Деңгейі көрсетілмеген'}`; $('#dialogTitle').textContent=m.title;
+  $('#dialogQuestion').textContent=m.question; $('#feedback').textContent='';
+  $('#missionSource').hidden=!m.sourceUrl;
+  if(m.sourceUrl){$('#missionSourceLink').href=m.sourceUrl;$('#missionSourceLink').textContent='Дереккөз: '+m.sourceTitle;}
+  $('#answerList').innerHTML=m.answers.map((a,n)=>`<button class="answer-option" data-answer="${n}">${String.fromCharCode(65+n)}. ${a}</button>`).join('');
+  document.querySelectorAll('[data-answer]').forEach(b=>b.addEventListener('click',()=>{
+    selectedAnswer=Number(b.dataset.answer);
+    document.querySelectorAll('[data-answer]').forEach(x=>x.classList.toggle('selected',x===b));
+    $('#feedback').textContent='';
+  }));
+  $('#checkAnswer').disabled=false; $('#checkAnswer').textContent='Жауапты тексеру';
+  const dialog = $('#missionDialog');
+  dialog.hidden = false;
+  document.body.classList.add('modal-open');
+  $('#dialogClose').focus();
+}
+$('#checkAnswer').addEventListener('click',()=>{
+  if(answerChecked){closeMission();return;}
+  if(selectedAnswer===null){$('#feedback').textContent='Алдымен жауап нұсқасын таңда.';return;}
+  const m=data.missions[activeMission], correct=selectedAnswer===m.correct;
+  if(correct){
+    const firstCompletion=!saved.done.includes(activeMission);
+    if(firstCompletion){saved.done.push(activeMission);saved.xp+=m.xp;save();}
+    $('#feedback').textContent='Дұрыс! '+(firstCompletion?'+'+m.xp+' XP алдың. ':'Бұл миссия бұрын орындалған, XP қайта берілмейді. ')+m.explain;
+    answerChecked=true;
+    $('#checkAnswer').textContent='Жабу';
+  }else{
+    $('#feedback').textContent='Бұл жауап дұрыс емес. Тағы бір рет ойланып, басқа нұсқаны таңда!';
+    document.querySelectorAll('[data-answer]').forEach(b=>b.classList.remove('selected'));
+    selectedAnswer=null;
+    return;
+  }
+  renderMissions();
+});
+function closeMission(){
+  const dialog=$('#missionDialog');
+  dialog.hidden=true;
+  document.body.classList.remove('modal-open');
+  activeMission=null; selectedAnswer=null; answerChecked=false;
+}
+$('#dialogClose').addEventListener('click',closeMission);
+$('#missionDialog').addEventListener('click',e=>{if(e.target===$('#missionDialog'))closeMission();});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('#missionDialog').hidden)closeMission();});
+$('#missionFilters').addEventListener('click',event=>{
+  const button=event.target.closest('[data-filter]');
+  if(!button)return;
+  missionFilter=button.dataset.filter;
+  renderMissions();
+});
+$('#difficultyFilters').addEventListener('click',event=>{
+  const button=event.target.closest('[data-difficulty-filter]');
+  if(!button)return;
+  missionDifficulty=button.dataset.difficultyFilter;
+  renderMissions();
+});
+$('#menuBtn').addEventListener('click',()=>document.querySelector('.topbar nav').classList.toggle('open'));
+renderStates();renderMissions();renderTimeline();renderMap();renderProgress();
+
+</script>
+</body>
+</html>
